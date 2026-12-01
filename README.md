@@ -1,6 +1,8 @@
 <div align="center">
   
 <a href="https://rentry.co/mentaI">rentry</a>  . anti-harrassment 
+
+-20 dni , dont take blocks personally
   
 <img src="https://i.postimg.cc/zGQgBzFV/anngr.png"/>
 
